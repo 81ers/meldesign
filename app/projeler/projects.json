@@ -60,7 +60,9 @@
       "/projeler/ganitabolu/RENDER13.webp",
       "/projeler/ganitabolu/RENDER14.webp",
       "/projeler/ganitabolu/RENDER16.webp",
-      "/projeler/ganitabolu/RENDER26.webp"
+      "/projeler/ganitabolu/RENDER26.webp",
+      "/projeler/ganitabolu/da826ac2a95b4712a90a1cfbe9b7a19d.webp",
+      "/projeler/ganitabolu/fc5834890a394e069b899e8d6a16ddc0.webp"
     ]
   },
   {
@@ -160,7 +162,7 @@
     "type": "Mağaza",
     "folder": "test1",
     "slug": "test1",
-    "visible": true,
+    "visible": false,
     "images": [
       "/projeler/test1/f87a350ecbfa481ba91a6920f3409158.webp",
       "/projeler/test1/38b100b749374596b763a9568cb33b0b.webp",
