@@ -187,5 +187,23 @@
     "images": [
       "/projeler/test4/3600d3b112ef48b9bdbc67117035ab6b.webp"
     ]
+  },
+  {
+    "id": 11,
+    "title": "RA HOUSE",
+    "location": "Rusya",
+    "type": "Rezidans",
+    "folder": "ra-house",
+    "slug": "ra-house",
+    "visible": true,
+    "images": [
+      "/projeler/ra-house/0ab7c70721f949aab6b7d9ee54925afd.webp",
+      "/projeler/ra-house/39c5f6a9f4f6426196957299a46577f1.webp",
+      "/projeler/ra-house/359b465b5a9944cd8388aec8b03afcbb.webp",
+      "/projeler/ra-house/ecc8ad090fb646c7beecfdbd9e6e7f6d.webp",
+      "/projeler/ra-house/9dea637517df49d8a05292a22d01a770.webp",
+      "/projeler/ra-house/88f6b27aa66644cf80da9f93ddff5a48.webp",
+      "/projeler/ra-house/f9c6be47cd7e4011ba78870a9be1c691.webp"
+    ]
   }
 ]
