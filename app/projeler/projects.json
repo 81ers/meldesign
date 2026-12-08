@@ -205,5 +205,20 @@
       "/projeler/ra-house/88f6b27aa66644cf80da9f93ddff5a48.webp",
       "/projeler/ra-house/f9c6be47cd7e4011ba78870a9be1c691.webp"
     ]
+  },
+  {
+    "id": 12,
+    "title": "RB HOUSE",
+    "location": "Rusya",
+    "type": "Rezidans",
+    "folder": "rb-house",
+    "slug": "rb-house",
+    "visible": true,
+    "images": [
+      "/projeler/rb-house/b3d008f87d7b456da037dd1ea0677627.webp",
+      "/projeler/rb-house/2efc538323a4490a85f0c8ab7b40a436.webp",
+      "/projeler/rb-house/0f55cc576eaf4ab78144f7a703f9641a.webp",
+      "/projeler/rb-house/aa03543aa9e045a2a4f65ed1a2772309.webp"
+    ]
   }
 ]
