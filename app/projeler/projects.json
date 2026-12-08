@@ -22,8 +22,8 @@
   {
     "id": 2,
     "title": "VILLA TRE",
-    "location": "Residential",
-    "type": "2025",
+    "location": "Düzce",
+    "type": "Konut",
     "folder": "Villatreduzce",
     "slug": "villa-tre",
     "visible": true,
